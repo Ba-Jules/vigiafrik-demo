@@ -1,0 +1,1 @@
+var e=`2026-12-12`,t={name:`[Nom de l’éditeur — à compléter]`,address:`[Adresse — à compléter]`,contact:`[Adresse e-mail de contact — à compléter]`,host:`Hostinger (serveur privé virtuel)`,hostLocation:`[Pays du centre de données — à compléter]`};export{e as n,t};
